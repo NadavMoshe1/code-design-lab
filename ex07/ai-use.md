@@ -2,24 +2,26 @@
 
 ## Tool / Model
 
-TODO
+ChatGPT
 
 ## Role
 
-TODO
+Developer
 
 ## Main prompt(s)
 
-TODO
+1. Implement `MyFuture` using the required API and the decisions in `behavior-final.md`.
 
 ## Inputs provided
 
-TODO
+- The original exercise and its example.
+- `behavior-final.md` and the required API for the implementation.
 
 ## Context
 
-Fresh context: yes / no
+Fresh context: yes
+
+I opened a new ChatGPT conversation for the implementation in step 4. 
 
 ## Notes
 
-TODO
